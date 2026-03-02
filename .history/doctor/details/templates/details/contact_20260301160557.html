@@ -1,0 +1,33 @@
+{% extends 'details/base.html' %}
+
+{% block title %}Contact{% endblock %}
+
+{% block content %}
+
+<h2 class="text-primary fw-bold">Contact Us</h2>
+<hr>
+
+<div class="row">
+    <div class="col-md-6">
+        <h5>Clinic Address</h5>
+        <p>Dewas, Madhya Pradesh, India</p>
+
+        <h5>Email</h5>
+        <p>drnamita@gmail.com</p>
+
+        <h5>Phone</h5>
+        <p>+91 9754287698</p>
+    </div>
+
+    <div class="col-md-6">
+        <h5>Send Message</h5>
+        <form>
+            <input type="text" class="form-control mb-3" placeholder="Your Name">
+            <input type="email" class="form-control mb-3" placeholder="Your Email">
+            <textarea class="form-control mb-3" rows="4" placeholder="Your Message"></textarea>
+            <button class="btn btn-primary">Send</button>
+        </form>
+    </div>
+</div>
+
+{% endblock %}

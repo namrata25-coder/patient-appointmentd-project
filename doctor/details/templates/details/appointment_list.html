@@ -1,0 +1,24 @@
+<h2>Appointment List</h2>
+
+<a href="/add/" class="btn btn-success">Add Appointment</a>
+
+<table border="1">
+<tr>
+    <th>Name</th>
+    <th>Email</th>
+    <th>Date</th>
+    <th>Action</th>
+</tr>
+
+{% for appointment in appointments %}
+<tr>
+    <td>{{ appointment.patient_name }}</td>
+    <td>{{ appointment.email }}</td>
+    <td>{{ appointment.date }}</td>
+    <td>
+        <a href="/update/{{ appointment.id }}">Edit</a>
+        <a href="/delete/{{ appointment.id }}">Delete</a>
+    </td>
+</tr>
+{% endfor %}
+</table>
